@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+rich
+customtkinter
+packaging
+pyinstaller
+pyinstaller-hooks-contrib
+cx_Freeze
